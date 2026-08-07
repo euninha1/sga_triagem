@@ -1,0 +1,7 @@
+Options -MultiViews
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^(.*)$ index.php [QSA,L]
+SetEnv APP_ENV prod
+SetEnv LANGUAGE pt_BR
+SetEnv DATABASE_URL mysql://atendimento:semfaz2026@10.16.0.39:3306/atendimento?charset=utf8mb4&serverVersion=5.7
